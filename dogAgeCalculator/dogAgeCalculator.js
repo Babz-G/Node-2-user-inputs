@@ -98,19 +98,54 @@
 // - Do you round up? Round down? Or show the exact decimal?
 // - Decide how you want your program to handle it and explain your choice in a comment.
 
+// ✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨
+//
+// // ✨✨OG CODE✨✨
+
+// let dogsName = process.argv[2];
+// let humanAge = Number(process.argv[3]);
+
+// let furryAge;
+
+// if (humanAge === 1) {
+//   furryAge = 15;
+// } else if (humanAge === 2) {
+//   furryAge = 24;
+// } else {
+//   furryAge = 24 + (humanAge - 2) * 5;
+// }
+
+// console.log(
+//   `Your dog, ${dogsName}, is ${humanAge} years old, but that's ${furryAge} years old in dog years!`
+// );
+
+// ✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨
+
+// ✨✨ COMMENTED CODE ✨✨
+
 let dogsName = process.argv[2];
+// reads the third item from the command line and stores it as the dog's name
+
 let humanAge = Number(process.argv[3]);
+// reads the fourth item from the command line and converts it from text to an actual number
 
 let furryAge;
+// creates an empty variable to store the dog age result in later
 
 if (humanAge === 1) {
+  // checks if the human age entered is exactly 1
+
   furryAge = 15;
+  // sets the dog age to 15, because 1 human year = 15 dog years
 } else if (humanAge === 2) {
   furryAge = 24;
+  // sets the dog age to 24, because 2 human years = 24 dog years
 } else {
   furryAge = 24 + (humanAge - 2) * 5;
+  // for any age over 2, starts at 24 and adds 5 dog years for every extra human year beyond 2
 }
 
 console.log(
   `Your dog, ${dogsName}, is ${humanAge} years old, but that's ${furryAge} years old in dog years!`
 );
+// prints a sentence to the terminal using the dog's name, human age, and calculated dog age
